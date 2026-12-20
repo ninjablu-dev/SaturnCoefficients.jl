@@ -1,2 +1,34 @@
 # Saturn.jl
-Julia implementation of the Saturn coefficient for matrix and embedding similarity.
+
+Julia implementation of the **Saturn Coefficient** and the **Adjusted RV Coefficient** (`Maye` and `Ghaziri` variants) for comparing data matrices.
+
+## Installation
+
+```julia
+using Pkg
+Pkg.add("Saturn")
+```
+
+## Usage
+
+```julia
+using Saturn
+
+X = randn(100, 20)
+Y = randn(100, 2)
+
+# Saturn Coefficient
+score = SaturnCoefficient(X, Y)
+
+# Adjusted RV Coefficient
+rv_maye = AdjustedRV(X, Y; version="Maye")
+rv_ghaziri = AdjustedRV(X, Y; version="Ghaziri")
+```
+
+## Benchmarks
+
+Benchmark scripts, datasets, and comparisons against the Python `saturnscore` implementation are available in [ninjablu-dev/saturn-stage](https://github.com/ninjablu-dev/saturn-stage).
+
+## License
+
+See [LICENSE](LICENSE) for details.
