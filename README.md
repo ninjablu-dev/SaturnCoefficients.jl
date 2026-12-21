@@ -1,4 +1,4 @@
-# Saturn.jl
+# SaturnCoefficients.jl
 
 Julia implementation of the **Saturn Coefficient** and the **Adjusted RV Coefficient** (`Maye` and `Ghaziri` variants) for comparing data matrices.
 
@@ -6,13 +6,13 @@ Julia implementation of the **Saturn Coefficient** and the **Adjusted RV Coeffic
 
 ```julia
 using Pkg
-Pkg.add("Saturn")
+Pkg.add("SaturnCoefficients")
 ```
 
 ## Usage
 
 ```julia
-using Saturn
+using SaturnCoefficients
 
 X = randn(100, 20)
 Y = randn(100, 2)

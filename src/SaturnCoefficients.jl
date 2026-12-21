@@ -1,4 +1,4 @@
-module Saturn
+module SaturnCoefficients
 
 using Statistics
 using LinearAlgebra
@@ -111,4 +111,4 @@ function SaturnCoefficient(original_matrix::Matrix{Float64}, umap_output_layout:
     return AdjustedRV(original_matrix_norm_dist, umap_output_layout_dist; version="Maye", center=true)
 end
 
-end # module Saturn
+end # module SaturnCoefficients

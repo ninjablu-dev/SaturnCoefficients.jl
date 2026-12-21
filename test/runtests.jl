@@ -1,4 +1,4 @@
-using Saturn
+using SaturnCoefficients
 using Test
 using LinearAlgebra
 
